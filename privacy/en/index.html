@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fajr App Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 1rem/1.65 system-ui, sans-serif; margin: 0; }
+    main { max-width: 47rem; margin: auto; padding: 2rem 1.2rem 3rem; }
+    h1, h2 { line-height: 1.2; }
+    h2 { font-size: 1.3rem; margin-top: 2rem; }
+    li { margin-bottom: .55rem; }
+    a { overflow-wrap: break-word; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Language and data deletion"><a href="../" hreflang="ru" lang="ru">Русский</a> · <a href="../../data-deletion/#en">Data deletion</a></nav>
+    <h1>Fajr App Privacy Policy</h1>
+    <p>This policy takes effect on publication. It covers the Android version of Fajr distributed through Google Play, package <code>com.kamil111777.fajr</code>. Fajr works without a user account.</p>
+    <p><strong>Developer</strong> — KAMIL GADZHIMURADOV.<br>
+      <strong>Support, privacy questions and data deletion requests</strong> — <a href="mailto:andreevpeta45@gmail.com">andreevpeta45@gmail.com</a>.</p>
+
+    <h2>Location and prayer times</h2>
+    <p>With your permission, Fajr gets your location while you use the app. On supported Android versions you can choose precise or approximate location. Fajr saves the most recent coordinates on your device to calculate prayer times, alarms, and the qibla direction. Its scheduler may use the saved coordinates while the app is closed.</p>
+    <p>On first launch, you can choose to keep location on your device. In that mode, the app calculates prayer times locally and may show previously saved weather. When you enable online prayer times and weather, the app sends requests directly to these providers.</p>
+    <ul>
+      <li>AlAdhan receives coordinates, the requested month and year, your prayer calculation method, and your Asr calculation setting. Those settings may indicate your chosen religious practice. The app may send saved coordinates to refresh the schedule in the background. <a href="https://aladhan.com/prayer-times-api">AlAdhan API documentation</a></li>
+      <li>Assolat receives the city name Grozny and the requested month and year when the app asks for the regional schedule. The app determines when to use that schedule from coordinates on your device. <a href="https://assolat.ru/docs">Assolat API documentation</a></li>
+      <li>MET Norway receives coordinates rounded to three decimal places to show weather on the home screen. Its service terms say that it logs IP addresses and the supplied coordinates. The logs are stored in Oslo, Norway. <a href="https://api.met.no/doc/TermsOfService">MET Norway terms</a></li>
+    </ul>
+    <p>You can turn off online prayer times and weather in Settings → About to stop requests that use your location. You can revoke access to your current location in Android's permission settings. In the Russian interface, the app setting is labelled «Онлайн-расписание и погода» under «Настройки» → «О приложении».</p>
+
+    <h2>Usage analytics</h2>
+    <p>Analytics is off by default. If you enable it in Settings → About, Fajr sends app installation, update, open and background events to PostHog Cloud in the European Union. The developer uses these events to count installations, launches and updates.</p>
+    <p>Each event may include a random installation and session identifier, event time, device model and manufacturer, Android version, display attributes, app and SDK versions, language, time zone and available network information. PostHog can see your IP address during the connection. IP anonymization is enabled in the project. Fajr disables IP-based geolocation, user profiles and session recording. Usage events exclude coordinates and activity inside individual app sections. <a href="https://posthog.com/privacy">PostHog Privacy Policy</a></p>
+    <p>Turning off analytics stops collection of new events. You can ask for previously submitted events to be deleted using the instructions below.</p>
+
+    <h2>Catalog and external pages</h2>
+    <p>To update the dua catalog, Fajr downloads shared files through GitHub or jsDelivr. These services receive the requested file path and technical details of the request, including the connection IP address. Your browser handles connections when you open an external link. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> · <a href="https://www.jsdelivr.com/terms/privacy-policy">jsDelivr Privacy Policy</a></p>
+    <p>GitHub Pages hosts the privacy policy and data deletion pages. When you visit one of these pages, GitHub logs and stores your IP address for security purposes. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a></p>
+
+    <h2>Security and retention</h2>
+    <p>Fajr sends its network requests over HTTPS. Current coordinates, calculation, sound and notification settings, the tasbih counter, progress and caches stay in Android's private app storage. They remain until replaced or cleared. Android backup and restore depend on your device settings.</p>
+    <p>PostHog events follow a 12-month retention policy. Its periodic cleanup may leave expired events in the active database for up to about two additional months. Existing backups typically expire after about two weeks. The providers of prayer times, weather and catalog files handle data according to their own policies. <a href="https://posthog.com/docs/privacy/data-storage">PostHog retention and backups</a></p>
+    <p>The developer uses your email address and the details you provide to handle your request and reply. Once those purposes have been met, the developer deletes the correspondence from their mailbox within the time required by applicable law. If the law requires specific records to be kept, the developer keeps them for the required period. Gmail processes the emails. <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></p>
+
+    <h2>Delete your data</h2>
+    <ul>
+      <li>On your device, open Android Settings → Apps → Fajr → Storage → Clear data. This clears app settings, saved coordinates, schedules and progress. Manage device backups separately through Android.</li>
+      <li>To request deletion of submitted analytics, copy your analytics identifier from Settings → About before clearing app data. In the Russian interface, look for «Скопировать идентификатор статистики». Send the identifier to the privacy contact above. The developer uses it to locate the events and will tell you the outcome. PostHog processes deletions asynchronously, and existing backups still expire on their own schedule.</li>
+      <li>You can contact the developer about requests already received by prayer time, weather and catalog providers. Those providers follow their own data handling policies.</li>
+    </ul>
+    <p>You can also use the email address above to request access to your data, correction of your data, or restriction of processing where applicable law gives you those rights.</p>
+    <p><a href="../../data-deletion/#en">Step-by-step data deletion instructions</a></p>
+  </main>
+</body>
+</html>
